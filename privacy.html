@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finewild — Privacy Policy</title>
+<style>
+  :root {
+    --ivory: #F4EFE6;
+    --oxblood: #3A141B;
+    --ink: #1C1C1C;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--ivory);
+  }
+  body {
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 28px 96px;
+  }
+  h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--oxblood);
+    line-height: 1.2;
+    font-weight: 600;
+  }
+  h1 {
+    font-size: 40px;
+    margin: 0 0 8px;
+    letter-spacing: 0.3px;
+  }
+  h2 {
+    font-size: 25px;
+    margin: 52px 0 14px;
+  }
+  h3 {
+    font-size: 19px;
+    margin: 32px 0 8px;
+  }
+  .eyebrow {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+    color: var(--oxblood);
+    opacity: 0.7;
+    margin: 0 0 28px;
+  }
+  .meta {
+    font-size: 14px;
+    color: #5a4d4d;
+    margin: 0 0 40px;
+  }
+  p { margin: 0 0 16px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin: 0 0 10px; }
+  a { color: var(--oxblood); text-decoration: underline; }
+  hr {
+    border: none;
+    border-top: 1px solid #d8cdbd;
+    margin: 56px 0;
+  }
+  .lede {
+    font-size: 19px;
+    color: #2a2020;
+  }
+  .callout {
+    background: #ECE3D4;
+    border-left: 3px solid var(--oxblood);
+    padding: 18px 22px;
+    margin: 24px 0;
+    border-radius: 2px;
+  }
+  .callout p:last-child { margin-bottom: 0; }
+  strong { color: #2a1015; }
+  .footer {
+    margin-top: 64px;
+    font-size: 14px;
+    color: #5a4d4d;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="eyebrow">Finewild</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: June 29, 2026</p>
+
+    <p class="lede">Finewild is a members-only discovery app for emerging, independent fashion and design brands. We built it to collect as little as possible. This policy explains exactly what we collect, why, and what we never do.</p>
+
+    <div class="callout">
+      <p><strong>The short version.</strong> We collect your account identity (your email and name from Apple or Google sign-in) and your subscription status from Apple. That's it. We do not sell your data, we show no advertising, we run no third-party ad or analytics trackers, and we add no affiliate or tracking codes when you visit a brand's site.</p>
+    </div>
+
+    <h2>Who we are</h2>
+    <p>Finewild is the data controller for the personal information described here. If you have any questions about this policy or your data, contact us at <a href="mailto:parisbrugemons@gmail.com">parisbrugemons@gmail.com</a>.</p>
+
+    <h2>What we collect, and why</h2>
+    <p>We only collect what we need to run a freemium, members-only catalog. All of the following is linked to your account and used solely to make the app work (account sign-in and member-only access). None of it is used for tracking, advertising, or analytics.</p>
+
+    <h3>Account identity (email and name)</h3>
+    <p>Signing in with <strong>Apple</strong> or <strong>Google</strong> is required to use Finewild. When you sign in:</p>
+    <ul>
+      <li>Your <strong>email address</strong> is provided by Apple or Google as part of the sign-in. (With Apple you may choose Apple's private relay address.)</li>
+      <li>Your <strong>name</strong> is provided once, on first sign-in, and is used to personalize the signed-in screens (for example, the greeting on your Account tab).</li>
+    </ul>
+    <p>We exchange the sign-in token from Apple or Google for a secure session and store your email and name in our authentication backend, <strong>Supabase</strong> (see "How your data is stored and shared" below). We never see or store your Apple or Google password.</p>
+
+    <h3>Account identifier (user ID)</h3>
+    <p>When you sign in, our backend assigns your account a unique user ID. On your device, your signed-in session is kept so you don't have to sign in every time you open the app. This identifier exists only to keep you signed in and to associate your account with your subscription. It is <strong>not</strong> used to track you across other apps or websites.</p>
+
+    <h3>Subscription status (purchase history)</h3>
+    <p>Some products in the catalog are member-only. Membership is an auto-renewable subscription — a 1-week free trial, then weekly, monthly, or yearly billing — purchased through Apple's <strong>App Store (StoreKit / In-App Purchase)</strong>.</p>
+    <ul>
+      <li><strong>Apple processes the payment.</strong> The transaction is tied to your Apple ID. <strong>Finewild never sees your card or payment details.</strong></li>
+      <li>Inside the app, we read only your <strong>entitlement state</strong> — essentially whether you have an active or trial subscription, or none — so we can unlock member-only content. This subscription status is linked to your account.</li>
+    </ul>
+
+    <h2>What we do <em>not</em> collect</h2>
+    <ul>
+      <li><strong>No advertising or analytics tracking.</strong> Finewild integrates no advertising SDKs, no third-party analytics, and no crash-reporting trackers.</li>
+      <li><strong>No device tracking identifiers.</strong> We do not collect an advertising identifier (IDFA), and we do not track you across other companies' apps or websites.</li>
+      <li><strong>No location, health, or contacts data.</strong></li>
+      <li><strong>No Gmail or order-history scanning.</strong> We do not read your inbox or your purchase history from other services.</li>
+      <li><strong>Your in-app activity stays on your device.</strong> Your favorites, your bag, and your recent searches are stored locally on your device and are not sent to our servers.</li>
+    </ul>
+
+    <h2>How your data is stored and shared</h2>
+    <p>We do not sell your personal data, and we do not share it for advertising. The only third parties involved are the service providers that make sign-in, payments, and the catalog work:</p>
+    <ul>
+      <li><strong>Apple</strong> — for "Sign in with Apple" and for processing subscription payments through the App Store.</li>
+      <li><strong>Google</strong> — for "Sign in with Google," if you choose it.</li>
+      <li><strong>Supabase</strong> — our backend, which stores your account (email, name, user ID) and hosts the brand and product catalog the app displays.</li>
+    </ul>
+    <p>These companies act as our providers — the channels your data is collected and stored through — not as data brokers or advertisers.</p>
+
+    <h2>Visiting brand sites</h2>
+    <p>Finewild takes no money from brands. When you choose to check out, the app opens the brand's <strong>own</strong> website in an in-app browser so you can complete your purchase directly with them. We open the brand's link <strong>as-is</strong>: we add <strong>no affiliate codes, no commission parameters, and no tracking</strong>. Any purchase you make on a brand's site is governed by that brand's own privacy policy and terms, not ours.</p>
+
+    <h2>Your choices and rights</h2>
+    <ul>
+      <li><strong>Access and deletion.</strong> You can ask us to access or delete your account data at any time. Email <a href="mailto:parisbrugemons@gmail.com">parisbrugemons@gmail.com</a> from the address associated with your account and we will delete your account and the email, name, and user ID we hold for it.</li>
+      <li><strong>Managing your subscription.</strong> You manage, cancel, or restore your subscription through your Apple ID in the Settings app on your device. Cancelling a subscription does not delete your account — contact us if you'd like your account removed.</li>
+      <li><strong>Local data.</strong> Your favorites, bag, and recent searches live on your device; removing the app from your device clears them.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Finewild is not directed to children, and we do not knowingly collect personal information from children.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we change this policy, we will update the effective date above and, where appropriate, notify you in the app. Continued use of Finewild after an update means you accept the revised policy.</p>
+
+    <h2>Contact us</h2>
+    <p>Questions, requests, or concerns about your privacy? Email <a href="mailto:parisbrugemons@gmail.com">parisbrugemons@gmail.com</a>.</p>
+
+    <hr>
+    <p class="footer">Finewild — independent taste, no ads, no brand money. Your membership is the only thing we answer to.</p>
+  </div>
+</body>
+</html>
